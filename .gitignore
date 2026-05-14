@@ -1,0 +1,18 @@
+# --- Backend (MediConnect-Backend) ---
+MediConnect-Backend/target/
+MediConnect-Backend/.env
+MediConnect-Backend/*.class
+MediConnect-Backend/*.log
+MediConnect-Backend/.mvn/
+MediConnect-Backend/mvnw
+MediConnect-Backend/mvnw.cmd
+
+# --- Frontend (HealthcareManagement-Frontend) ---
+MediConnect-Frontend/
+
+# --- IDE & System Files ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
